@@ -336,12 +336,12 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "6df517dcf6486d38441dd005c656a031bf46acc25a6bfb172a3791ba5d371e6a"
+hash = "ca07395914635376c5d9444d08923a439d4a71768371ec587ffa8b8aaf9a2191"
 metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "6a734918122ba0dd74ce1eb063a854e2f77313ef744f150044063711bea3b8f8"
+hash = "ee876369561457244c9e82a7c37522de8d429d2508aaac7d204ce7ca5ab235ca"
 metafile = true
 
 [[files]]
@@ -516,7 +516,7 @@ metafile = true
 
 [[files]]
 file = "mods/no-chat-reports.pw.toml"
-hash = "e7f4d387986331bdd5c9ca4053910dc3c4b62bc67c7690abd0b92574398e054b"
+hash = "ce44a1cad6bc62e55371548c160f44df4206178be91a11fc039600ff94c69cba"
 metafile = true
 
 [[files]]
@@ -551,7 +551,7 @@ metafile = true
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
-hash = "5445ee8d7c6d8e1007b5c241ec32c078a1a5c0173f4318c6f7e6f2e645ede1fc"
+hash = "3e4d0a6556a3c81eb5f345ffbbd046af1ae64c87d0a13c72cc8819dd35b4e791"
 metafile = true
 
 [[files]]
@@ -566,7 +566,7 @@ metafile = true
 
 [[files]]
 file = "mods/server-side-horror.pw.toml"
-hash = "77fba0eca6663b343ab2f70c5ec2d94969e56c59e73b8f3d344975eea2f42a9c"
+hash = "2e30f157d0036137a12fcb88629293da392ded0703233b27ab586a4902e8c64f"
 metafile = true
 
 [[files]]
