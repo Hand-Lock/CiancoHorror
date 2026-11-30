@@ -3,7 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { P, log, color, git, refresh, readMods, packInfo, modrinth, readJSON, matchAny } from '../lib/util.mjs';
 import { ensureJars, jarMeta, allIds } from '../lib/jars.mjs';
-import { DROPPED, LOCAL_ONLY } from '../lib/rules.mjs';
+import { DROPPED, LOCAL_ONLY, PRESERVE } from '../lib/rules.mjs';
+import { readIndex } from '../lib/index-toml.mjs';
 import { satisfies } from '../lib/semver.mjs';
 import { ownerResolver } from '../lib/configs.mjs';
 import { baseProjectIds } from '../lib/base.mjs';
@@ -115,6 +116,21 @@ export async function run({ flags }) {
       if (serverOnly && !serverSlugs.has(o.slug)) add('warn', `${shown}/${e}: owner ${o.slug} is not in the server set`);
       if (flags.verbose) log.info(`${shown}/${e} ← ${o.slug} (${o.how})`);
     }
+  }
+
+  // 6. options.txt resource pack filenames + PRESERVE flags in index.toml
+  const optsPath = path.join(P.pack, 'options.txt');
+  if (fs.existsSync(optsPath)) {
+    const rpLine = fs.readFileSync(optsPath, 'utf8').split('\n').find((l) => l.startsWith('resourcePacks:'));
+    if (rpLine) {
+      const rpFiles = new Set(all.filter((m) => m.dir === 'resourcepacks').map((m) => m.raw.filename).filter(Boolean));
+      for (const m of rpLine.matchAll(/"file\/([^"]+)"/g)) {
+        if (!rpFiles.has(m[1])) add('error', `pack/options.txt references missing resource pack "file/${m[1]}"`);
+      }
+    }
+  }
+  for (const f of readIndex().files || []) {
+    if (matchAny(f.file, PRESERVE) && !f.preserve) add('warn', `pack/index.toml: "${f.file}" is in PRESERVE but missing preserve = true`);
   }
 
   // report

@@ -8,6 +8,7 @@ tools/node_modules/
 *.env
 .env*
 servers.dat*
+!pack/servers.dat
 usercache.json
 .claude/settings.local.json
 # packwiz-installer state if run in-tree

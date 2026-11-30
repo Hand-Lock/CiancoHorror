@@ -4,6 +4,7 @@
 /** Files that we ship but never overwrite after first install (packwiz `preserve = true`). */
 export const PRESERVE = [
   'options.txt',
+  'servers.dat',
   'config/sodium-options.json',
   'config/presencefootsteps/userconfig.json5',
   'config/modmenu.json',

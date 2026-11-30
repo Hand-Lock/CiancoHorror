@@ -38,12 +38,21 @@ export async function findUpdates({ releaseOnly = false } = {}) {
 
 export function writeVersion(m, v) {
   const file = v.files.find((f) => f.primary) || v.files[0];
+  const oldFilename = m.raw.filename;
   const t = structuredClone(m.raw);
   t.filename = file.filename;
   t.download = { url: file.url, 'hash-format': 'sha512', hash: file.hashes.sha512 };
   t.update = { ...(t.update || {}), modrinth: { 'mod-id': v.project_id, version: v.id } };
   const { name, filename, side, ...rest } = t;
   fs.writeFileSync(m.file, tomlStringify({ name, filename, side: side || 'both', ...rest }) + '\n');
+  if (m.dir === 'resourcepacks' && oldFilename && oldFilename !== file.filename) {
+    const optsPath = path.join(P.pack, 'options.txt');
+    if (fs.existsSync(optsPath)) {
+      const opts = fs.readFileSync(optsPath, 'utf8');
+      const nextOpts = opts.replaceAll(`file/${oldFilename}`, `file/${file.filename}`);
+      if (nextOpts !== opts) fs.writeFileSync(optsPath, nextOpts);
+    }
+  }
 }
 
 export async function run({ args, flags }) {

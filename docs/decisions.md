@@ -27,3 +27,6 @@ Newest last. One line of context, the decision, and why. Mod-level "why" lives i
 
 ## 2026-11-22 — Client migration
 - **The dev Prism instance is synced by `ch client:sync`, without the packwiz-installer PreLaunchCommand** (the original plan had one). *Why:* a pre-launch update from the `release` branch would undo the working-tree changes being tested. Friends' instances (the onboarding zip) do self-update from `release`.
+
+## 2026-11-30 — Default server list
+- **Clean `pack/servers.dat` shipped with `preserve = true`** containing only `CiancoHorror Server` (`lauseta.exaroton.me`). *Why:* new installs get the server by default without overwriting existing players' server lists.

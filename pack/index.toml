@@ -155,7 +155,6 @@ hash = "392d8ea8339a82d88b06e94c8df3a14ba67a8a79b094704cc38f9f1c2429c0ce"
 [[files]]
 file = "config/modmenu.json"
 hash = "e8f1becee4d20e11702910e0d3eedbe35175922c6ba1a98b52efeb8c9ab3a11d"
-preserve = true
 
 [[files]]
 file = "config/moreculling.toml"
@@ -188,7 +187,6 @@ hash = "b045a673f9809fab19d1fa69522071ae65df7ac54b68cccb545d5f8c793eeb81"
 [[files]]
 file = "config/presencefootsteps/userconfig.json5"
 hash = "124f41f08b0b4a6e4d049c4d680134794f832bcc079e1d28b2a45b4f6c6dcf8f"
-preserve = true
 
 [[files]]
 file = "config/quick-pack.json"
@@ -269,7 +267,6 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 [[files]]
 file = "config/sodium-options.json"
 hash = "a254b8f531a8cef6ade6f1b860e80ee4cfbf5fb5905d0963c24b121c4f6518a2"
-preserve = true
 
 [[files]]
 file = "config/spookydoors-common.toml"
@@ -646,10 +643,13 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "4e01ad324d5b8414baccf26df9680984f242d30c02011f091cdd60470148ca01"
-preserve = true
+hash = "3806fbe7d839b4ee2223ff3569a019392b46a51bbdc91b26cb33d6daea43d57b"
 
 [[files]]
 file = "resourcepacks/golden-days.pw.toml"
 hash = "690b4db72d109aefd494bcb2af40402026e0a13b4ce9b878afef8c604ddb7b07"
 metafile = true
+
+[[files]]
+file = "servers.dat"
+hash = "dfc2804a8eb5e5e1c8faeecb98a36c6fe1ec631eeaa2811d6fe5ad8eff999d0c"
