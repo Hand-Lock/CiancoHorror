@@ -9,4 +9,4 @@ on the Exaroton server (tracked in the deploy manifest; nothing else in the worl
 - Load hook: `data/minecraft/tags/function/load.json` → `{ "values": ["ciancohorror:load"] }`
 - Overriding another mod's data: put files under that mod's namespace (e.g. `data/fromthefog/...`).
 
-See `.claude/skills/make-datapack/SKILL.md`.
+See `.agents/skills/make-datapack/SKILL.md`.

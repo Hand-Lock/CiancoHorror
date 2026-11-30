@@ -36,7 +36,7 @@ The repo is the source of truth (packwiz format). Everything else is derived fro
 ```
 
 Requirements: Node ≥ 20, Java 25, git, [packwiz](https://github.com/packwiz/packwiz) (`go install github.com/packwiz/packwiz@latest`), and `gh` for releases.
-See `CLAUDE.md` for the layout, rules and gotchas, `docs/catalog.json` for why each mod is here, and `docs/decisions.md` for the decision log.
+See `AGENTS.md` (symlinked at `CLAUDE.md`) for the layout, rules and gotchas, `docs/catalog.json` for why each mod is here, and `docs/decisions.md` for the decision log.
 
 ### The dev instance
 The maintainer's Prism instance (`CiancoHorror`) is **not** self-updating. `./ch client:sync` installs the working tree into it, so changes can be tested before release.
