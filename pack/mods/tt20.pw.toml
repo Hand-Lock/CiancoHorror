@@ -1,13 +1,13 @@
 name = "TT20 (TPS Fixer)"
-filename = "tt20-0.8.5+mc26.3-fabric.jar"
+filename = "tt20-0.9.3+mc26.3-fabric.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/YS3ZignI/versions/4v41bQe4/tt20-0.8.5%2Bmc26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/YS3ZignI/versions/X4d1kC2P/tt20-0.9.3%2Bmc26.3-fabric.jar"
 hash-format = "sha512"
-hash = "00cb41024081b132a7f6a7310fe072839990f90dcaeac847df9e703e345421d64b5db11adca31fc26ee7177d029a776cb66f1a86712f1e3445f397ffdc9f52db"
+hash = "74bc50df40cdd8004361b790140d84ff106405ebc39b73b4c54548b1819ed860559ac42b77e87974298ce022bc4acbe5211cdd5d66be463d5532efec0a355588"
 
 [update.modrinth]
 mod-id = "YS3ZignI"
-version = "4v41bQe4"
+version = "X4d1kC2P"
 

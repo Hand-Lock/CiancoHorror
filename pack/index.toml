@@ -326,7 +326,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "6b879419188c131ba7ce19dfa0727894f777788ae869b0c4b78545f39ce9f6dd"
+hash = "92763964af5d32a3f61c08af6bacfa530cde3bf396c225169e31fdc34f79bb27"
 metafile = true
 
 [[files]]
@@ -411,7 +411,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "ce4f2e5c009de1b86a4d91d2913dab1ed1ec082f5342a06a1ea619606059207e"
+hash = "e13e2aa654e80906d8901f27e1168b949f78ae857e9b3d28cdbdc869f0c7a855"
 metafile = true
 
 [[files]]
@@ -481,7 +481,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "4b5fb076afdd3475d4a99bb5f20e6a30b2b5b2391f3690ee2bac236528727c64"
+hash = "22582b561dff8336b3f9e0b359699d67e7706286b40a432eb4070e8642b6a312"
 metafile = true
 
 [[files]]
@@ -561,7 +561,7 @@ metafile = true
 
 [[files]]
 file = "mods/scalablelux.pw.toml"
-hash = "20d3db76a0b903b6009d4b6143b55aef2d7484ff97ab424621158bcd51d8363d"
+hash = "54dc1f55be2c25b65f13a4aac074cd794ed70174a02445d6e0a68ba63c03c5ce"
 metafile = true
 
 [[files]]
@@ -571,7 +571,7 @@ metafile = true
 
 [[files]]
 file = "mods/servercore.pw.toml"
-hash = "15a6393dc50f01313e735720471b629e8daebbc27ade1ffc3f1ba55a8f572c92"
+hash = "84b749448b8cbd4d5ed807cc753531abc248891befbd9ccf7c778f4aad1a8836"
 metafile = true
 
 [[files]]
@@ -621,7 +621,7 @@ metafile = true
 
 [[files]]
 file = "mods/tt20.pw.toml"
-hash = "0779ea6487154e49f180f5f5e51fe8feb99abcba2db9182edc28bea04a7d18f9"
+hash = "114b54efd964fa431b6c7fa12d4db04d1ca1f0fd528d8375935ebf1255f0c9c6"
 metafile = true
 
 [[files]]
